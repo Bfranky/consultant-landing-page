@@ -1,12 +1,10 @@
-// tailwind.config.js
-export default {
-  darkMode: "class", // important for manual toggle
+module.exports = {
+  darkMode: 'class', // This is crucial!
   content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
     extend: {},
   },
   plugins: [],
-};
+}
